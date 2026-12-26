@@ -29,7 +29,7 @@
 	},
 	"entrypoints": {
 		"main": [
-			"io.github.username.modid.ModId"
+			"io.github.StarlitHorizon.blades_of_the_stars.BladesOfTheStars"
 		],
 		"client": [
 		]
