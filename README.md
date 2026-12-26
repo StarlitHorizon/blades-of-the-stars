@@ -2,18 +2,20 @@
 <center><img alt="mod preview" src="https://upload.wikimedia.org/wikipedia/commons/7/70/Example.png"/></center>
 
 <center>
-A short quick summary of this mod
+Small weapon mod adding some fancy melee weapons.
 </center>
 
 ---
 
-A long description of your mod, including 
-- Dot point lists of all features
+Adds some weapons, mostly melee.
+- Sword
+- Longsword
+- Scythe
+- Rapier
 
 `path/to/config/files` if you have them
 
 Screenshots of features where possible
 
 ---
-
-A footnote for special thanks, credits, and other shoutouts - including "created at modfest" banners.
+[![Modfest 26.4.1 Badge](https://github.com/ModFest/art/blob/v2/badge/svg/sidequest/cozy.svg)](https://modfest.net/sidequest)

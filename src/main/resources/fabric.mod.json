@@ -16,9 +16,9 @@
 		"sources": "${sources}"
 	},
 	"license": "${license}",
-	"icon": "assets/${modId}/icon.png",
+	"icon": "assets/blades_of_the_stars/icon.png",
 	"mixins": [
-		"${modId}.mixins.json"
+		"blades_of_the_stars.mixins.json"
 	],
 	"depends": {
 		"minecraft": ">=${minecraftVersion}",
