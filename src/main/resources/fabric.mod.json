@@ -16,9 +16,9 @@
 		"sources": "${sources}"
 	},
 	"license": "${license}",
-	"icon": "assets/blades_of_the_stars/icon.png",
+	"icon": "assets/the_stars_aligned/icon.png",
 	"mixins": [
-		"blades_of_the_stars.mixins.json"
+		"the_stars_aligned.mixins.json"
 	],
 	"depends": {
 		"minecraft": ">=${minecraftVersion}",
@@ -29,9 +29,10 @@
 	},
 	"entrypoints": {
 		"main": [
-			"io.github.StarlitHorizon.blades_of_the_stars.BladesOfTheStars"
+			"io.github.StarlitHorizon.the_stars_aligned.TheStarsAligned"
 		],
 		"client": [
+			"io.github.StarlitHorizon.the_stars_aligned.TSAKeyMappings"
 		]
 	}
 }
